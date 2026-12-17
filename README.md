@@ -57,3 +57,6 @@ Official setup references: https://vercel.com/docs/frameworks/full-stack/nextjs 
 
 ## Verification
 `npm run test:smoke` builds the production app and exercises all five pages, owner-only sign-in, public catalogue CRUD, booking submission, enquiry updates and logout using an isolated local mock Supabase API. It never connects to your real database. After setting your Supabase credentials, test the real deployment by signing in, creating a temporary product and submitting a test booking, then remove/close the test records.
+
+## V3 visual update
+Four illustrative vehicle images, accessible slideshow controls and vehicle-prefilled booking links. Existing Supabase configuration is unchanged.
