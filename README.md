@@ -60,3 +60,6 @@ Official setup references: https://vercel.com/docs/frameworks/full-stack/nextjs 
 
 ## V3 visual update
 Four illustrative vehicle images, accessible slideshow controls and vehicle-prefilled booking links. Existing Supabase configuration is unchanged.
+
+## V4
+Automatic cinematic showcase, no thumbnail strip, revised Mk2 Cupra K1 illustration. Existing database setup unchanged.
